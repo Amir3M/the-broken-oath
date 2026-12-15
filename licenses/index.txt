@@ -1,0 +1,17 @@
+The Broken Oath — third-party software and fonts
+
+@fontsource/cinzel 5.3.1 (OFL-1.1)
+https://fontsource.org/fonts/cinzel
+fontsource-cinzel.txt
+
+@fontsource/crimson-pro 5.3.1 (OFL-1.1)
+https://fontsource.org/fonts/crimson-pro
+fontsource-crimson-pro.txt
+
+@fontsource/vazirmatn 5.3.1 (OFL-1.1)
+https://fontsource.org/fonts/vazirmatn
+fontsource-vazirmatn.txt
+
+three 0.180.0 (MIT)
+https://threejs.org/
+three.txt

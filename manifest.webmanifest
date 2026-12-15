@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "The Broken Oath",
+  "short_name": "Broken Oath",
+  "description": "Run for love. Ride for revenge. A first-person journey through a fallen kingdom.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#161419",
+  "background_color": "#161419",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

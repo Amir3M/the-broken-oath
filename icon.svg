@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="The Broken Oath">
+  <defs>
+    <linearGradient id="silk" x2="0" y2="1">
+      <stop stop-color="#90374a"/>
+      <stop offset="1" stop-color="#4c1526"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".28" y2="1">
+      <stop stop-color="#ffe4a0"/>
+      <stop offset=".52" stop-color="#eec376"/>
+      <stop offset="1" stop-color="#b87b3b"/>
+    </linearGradient>
+  </defs>
+  <path fill="#161419" d="M0 0h128v128H0z"/>
+  <path fill="url(#silk)" stroke="url(#gold)" stroke-width="3" d="M25 29Q49 29 64 16Q79 29 103 29V57Q103 88 64 111Q25 88 25 57Z"/>
+  <path fill="none" stroke="#f4ce81" stroke-opacity=".48" d="M30 34Q48 34 64 22Q80 34 98 34V57Q98 86 64 105Q30 86 30 57Z"/>
+  <g fill="url(#gold)">
+    <path d="M64 30L69 43L66 48V62L78 54L81 42L84 54L93 50L82 60L67 71L68 83L80 89L68 87L64 95L60 87L48 89L60 83L61 71L46 60L35 50L44 54L47 42L50 54L62 62V48L59 43Z"/>
+    <path d="M42 66Q54 66 57 77Q46 77 42 66M86 66Q74 66 71 77Q82 77 86 66M54 37Q62 44 57 54Q50 47 54 37M74 37Q66 44 71 54Q78 47 74 37"/>
+  </g>
+</svg>
